@@ -16,7 +16,7 @@ body {
     width: 100%;
     height: 100vh;
     overflow: hidden;
-     background-image: url('https://cdn.pixabay.com/photo/2025/02/11/21/33/kingfisher-9399869_1280.jpg');
+     background-image: url('images/background-image.webp');
     background-size: cover;
     background-position: center;
 }
@@ -131,7 +131,7 @@ body {
     align-items: flex-start;
     flex-direction: column;
     text-align: left;
-    background-image: url(https://cdn.pixabay.com/photo/2020/10/05/19/00/hot-air-balloons-5630493_960_720.jpg);
+    background-image: url(images/card-background1.jpg);
     background-position: center;
     background-size: cover;
     padding: 20px;
@@ -149,7 +149,7 @@ body {
     align-items: flex-start;
     flex-direction: column;
     text-align: left;
-    background-image: url(https://cdn.pixabay.com/photo/2025/06/18/14/05/bull-9667294_1280.jpg);
+    background-image: url(images/card-background2.jpg);
     background-position: center;
     background-size: cover;
     padding: 20px;
@@ -166,7 +166,7 @@ body {
     align-items: flex-start;
     flex-direction: column;
     text-align: left;
-    background-image: url(https://cdn.pixabay.com/photo/2024/11/30/15/55/eiffel-tower-9235220_1280.jpg);
+    background-image: url(images/card-background3.jpg);
     background-position: center;
     background-size: cover;
     padding: 20px;
